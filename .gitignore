@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+.react-native/
+
+# Testing and coverage
+coverage/
+*.lcov
+
+# Build output
+dist/
+build/
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+ios/build/
+ios/Pods/
+
+# Native development files
+*.keystore
+*.jks
+ios/DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# Metro / tooling caches
+.cache/
+.parcel-cache/
+.eslintcache
+*.log
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
